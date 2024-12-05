@@ -7,63 +7,6 @@ import org.openqa.selenium.WebDriver;
 
 
 public class yakshaHealthAppPages extends StartupPage {
-	
-
-	By usernameTextbox = By.xpath("");
-	By passwordTextbox = By.xpath("");
-	
-	By registeredPatientTextElement = By.xpath("");
-	By billingNavigationMenuElement = By.xpath("");
-	By selectCounterPopupElement = By.xpath("");
-	By new1TextElement = By.xpath("");
-	By new2TextElement = By.xpath("");
-	By new3TextElement = By.xpath("");
-	By old1TextElement = By.xpath("");
-	By opdCounterTextElement = By.xpath("");
-	By addNewButtonElement = By.xpath("");
-	By addNewPatientTextElement = By.xpath("");
-
-	By firstNameTextFieldElement = By.xpath("");
-	By middleNameTextFieldElement = By.xpath("");
-	By lastNameTextfieldElement = By.xpath("");
-	By ageTextfieldElement = By.xpath("");
-	By contactNumberTextfieldElement = By.xpath("");
-
-	By countryDropdownByElement = By.xpath("");
-	By registerAndBillingButtonElement = By.xpath("");
-	By errorMessageOfRegisterBillingByElement = By.xpath("");
-	By closeButtonOfAddNewpatientpage = By.xpath("");
-
-	By dispensaryToggle = By.xpath("");
-	By prescriptionSubMenu = By.xpath("");
-	By saleSubMenu = By.xpath("");
-	By stockSubMenu = By.xpath("");
-	By counterSubMenu = By.xpath("");
-	By reportsSubMenu = By.xpath("");
-	By patientConsumptionSubMenu = By.xpath("");
-
-	
-	By dispensaryLeftNavigationMenu = By.xpath("");
-	By settingLeftNavigationMenu = By.xpath("");
-	By usernameTextfield=By.id("");
-	By passwordTextfield=By.id("");
-	By signInButton=By.id("l");
-	By billingTab=By.xpath("");
-	By new1Counter=By.xpath("");
-	By ipBillingTab=By.xpath("");
-	By searchBar=By.id("");
-	By viewDetailsButton=By.xpath("");
-	By calendarField=By.xpath("");
-	By editItemsButton=By.xpath("");
-	By checkBox=By.xpath("");
-	By doctorTab=By.xpath("");
-	By cancelButton=By.xpath("");
-	By settingsButton=By.xpath("");
-	By securityButton=By.xpath("");
-	By deactivateButton=By.xpath("");
-	By appointmentTab=By.xpath("");
-	By keyboardButton=By.xpath("");
-	By tooltip=By.xpath("");
 
 
 	String pageName = this.getClass().getSimpleName();
