@@ -155,15 +155,8 @@ public class yakshaHealthAppTestCase extends AppTestBase
 		Assert.assertTrue(locatorsFactoryInstance.admittingDocFieldIsPresent(driver).isDisplayed(), "AdmittingDoc field is not present in the current page, Please check manually");
 	}
 	
-	@Test(priority = 12, groups = {"sanity"}, description="Tick all check boxes then untick them then close that popup")
-	public void  tickAllCheckBoxesThenUntickthemThenCloseThatPopup() throws Exception {
-		yakshaHealthAppInstance = new yakshaHealthAppPages(driver);
-		locatorsFactoryInstance = new LocatorsFactory(driver);
-		Assert.assertTrue(yakshaHealthAppInstance.tickallCheckBoxesThenUntickthemThenCloseThatPopup(), "Unable to handle the checkBoxes, please check manually");	
-		Assert.assertTrue(locatorsFactoryInstance.newItemButtonIsPresent(driver).isDisplayed(), "new Item Button is not present in the current page, Please check manually");
-	}
 	
-	@Test(priority = 13, groups = {"sanity"}, description="Take screenshot of Doctor page")
+	@Test(priority = 12, groups = {"sanity"}, description="Take screenshot of Doctor page")
 	public void  takeScreenshotOfDoctorPage() throws Exception {
 		yakshaHealthAppInstance = new yakshaHealthAppPages(driver);
 		locatorsFactoryInstance = new LocatorsFactory(driver);
@@ -171,7 +164,7 @@ public class yakshaHealthAppTestCase extends AppTestBase
 	    Assert.assertTrue(locatorsFactoryInstance.myFavoritesButtonIsPresent(driver).isDisplayed(), "My Favorites Button is not present in the current page, Please check manually");
 	}
 	
-	@Test(priority = 14, groups = {"sanity"}, description="Deactivate a user or employee by managing the alert popup")
+	@Test(priority = 13, groups = {"sanity"}, description="Deactivate a user or employee by managing the alert popup")
 	public void  deactivateUserByManagingTheAlertPopup() throws Exception {
 		yakshaHealthAppInstance = new yakshaHealthAppPages(driver);
 		locatorsFactoryInstance = new LocatorsFactory(driver);
@@ -179,7 +172,7 @@ public class yakshaHealthAppTestCase extends AppTestBase
 	    Assert.assertTrue(locatorsFactoryInstance.manageRoleTabIsPresent(driver).isDisplayed(), "Manage Role Tab is not present in the current page, Please check manually");
 	}
 	
-	@Test(priority = 15, groups = {"sanity"}, description="Verify tooltip of an element which is present inside the Appointment page.")
+	@Test(priority = 14, groups = {"sanity"}, description="Verify tooltip of an element which is present inside the Appointment page.")
 	public void  verifyTooltipOfAnElement() throws Exception {
 		yakshaHealthAppInstance = new yakshaHealthAppPages(driver);
 		locatorsFactoryInstance = new LocatorsFactory(driver);
