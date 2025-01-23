@@ -62,7 +62,7 @@ public class yakshaHealthAppPages extends StartupPage {
 	/**@test3
 	 * about this method performKeyBoardOperationToOpenAddNewPatientPopup() 
 	 * @param : null
-	 * @description : it will perfor Key board operation (Alt +N) to open the Add new patient page
+	 * @description : it will perform Key board operation (Alt +N) to open the Add new patient page
 	 * @return : String
 	 * @author : Yaksha
 	 */
@@ -72,7 +72,7 @@ public class yakshaHealthAppPages extends StartupPage {
 
 	/**@Test4
 	 * about this method fillTheTextFieldInAddNewPatientPopup() 
-	 * @param : get the data from json file as type Map<String, String> expectedData
+	 * @param : get the data from Excel file as type Map<String, String> expectedData
 	 * @description : enter value in text field of Add New Patient as per json expected data and fetch the value of that text field ,
 	 * @return : fetch the value text field as string type
 	 * @author : Yaksha
@@ -143,7 +143,7 @@ public class yakshaHealthAppPages extends StartupPage {
 	/**@Test6
 	 * about this method verifyIndiaIsSelectedFromCountryDropdown() 
 	 * @param : get the data from json file as type Map<String, String> expectedData
-	 * @description : it will select the country as per json expected data
+	 * @description : it will select the country as per excel expected data.
 	 * @return : String
 	 * @author : Yaksha
 	 */
@@ -166,7 +166,7 @@ public class yakshaHealthAppPages extends StartupPage {
 	/**@test8
 	 * about this method verifyDispensaryArrowIsExpanding() 
 	 * @param : null
-	 * @description : it is verify all fields is present in current page or not 
+	 * @description : Verify that the dispensary modules's arrow is expanding, and submodules are being displayed.
 	 * @return : true
 	 * @author : Yaksha
 	 */
@@ -177,7 +177,7 @@ public class yakshaHealthAppPages extends StartupPage {
 	/**@test9
 	 * about this method verifyDispensaryArrowIsMinimizing() 
 	 * @param : null
-	 * @description : it is verify all fields is present in current page or not 
+	 * @description : Verify that the dispensary module's arrow is minimizing properly. 
 	 * @return : true
 	 * @author : Yaksha
 	 */
@@ -188,7 +188,7 @@ public class yakshaHealthAppPages extends StartupPage {
 	/**@test10
 	 * about this method verifyControlScrollingFromDispensaryToSettingModule() 
 	 * @param : null
-	 * @description : it is verify all fields is present in current page or not 
+	 * @description : Verify that the left navigation menu scroll bar is scrolling from Dispensary module to settings module.
 	 * @return : true
 	 * @author : Yaksha
 	 */
@@ -199,26 +199,16 @@ public class yakshaHealthAppPages extends StartupPage {
 	/**@Test11
 	 * about this method searchForPatientAndViewDetailsOfSelectedPatient()
 	 * @param : Map<String, String>
-	 * @description : Search for a patient name and view the details of the selected patient
+	 * @description : Search for a patient name and view the details of the selected patient.
 	 * @return : boolean
 	 * @author : Yaksha
 	 */
 	public boolean searchForPatientAndViewDetailsOfSelectedPatient(Map<String, String> expectedData) throws Exception {
 		return false;
 	}
-	/**@Test12
-	 * about this method tickallCheckBoxesThenUntickthemThenCloseThatPopup()
-	 * @param : null
-	 * @description : tick all CheckBoxes Then Untick them Then Close That Popup
-	 * @return : boolean
-	 * @author : Yaksha
-	 */
-	public boolean tickallCheckBoxesThenUntickthemThenCloseThatPopup() throws Exception {
-		return false;
-	}
 	
- 
-	/**@Test13
+	
+	/**@Test12
 	 * about this method takeScreenshotOfTheDoctorPage()
 	 * @param : null
 	 * @description : go to the doctor tab and take a screenshot
@@ -229,10 +219,10 @@ public class yakshaHealthAppPages extends StartupPage {
 		return false;
 	}
 	
-	/**@Test14
+	/**@Test13
 	 * about this method deactivateUserByManagingAlertPopup()
 	 * @param : null
-	 * @description : Go to settings then go to security and click on cancel button in the popup
+	 * @description : Go to settings then go to security, click Deactivate button and click on cancel button in the popup
 	 * @return : boolean
 	 * @author : Yaksha
 	 */
@@ -240,10 +230,10 @@ public class yakshaHealthAppPages extends StartupPage {
 		return false;
 	}
 	
-	/**@Test15
+	/**@Test14
 	 * about this method verifyToolTipOfAnElement()
 	 * @param : null
-	 * @description :go to appointmentTab and verify the tooltip value/text
+	 * @description :go to appointmentTab and verify the tooltip value/text.
 	 * @return : String
 	 * @author : Yaksha
 	 */
